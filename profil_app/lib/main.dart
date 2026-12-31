@@ -249,9 +249,9 @@ class MyHomePage extends StatelessWidget {
       width: double.infinity,
       padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 18),
       decoration: BoxDecoration(
-        color: biru.withValues(alpha: 0.32),
+        color: biruMuda,
         borderRadius: BorderRadius.circular(14),
-        border: Border.all(color: biru.withValues(alpha: 0.16)),
+        border: Border.all(color: biru.withValues(alpha: 0.12)),
       ),
       child: Text(
         item,
